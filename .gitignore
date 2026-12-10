@@ -1,0 +1,11 @@
+# piperr54 local ignores (2f9638)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.mypy_cache/
+.coverage
